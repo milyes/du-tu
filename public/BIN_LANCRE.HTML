@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIN_LANCRE — Audio Sync Hub Z-CORE / IA22 Launcher</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: #020617;
+      color: #f1f5f9;
+      font-family: system-ui, -apple-system, 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: #0f172a;
+      border: 1px solid #38bdf8;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hero-title { font-size: 18px; font-weight: 800; color: #38bdf8; letter-spacing: 0.3px; }
+    .hero-sub { font-size: 12px; color: #94a3b8; margin-top: 2px; font-family: ui-monospace, monospace; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      font-family: ui-monospace, monospace;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+    }
+    .badge-ok {
+      border-color: rgba(16, 185, 129, 0.4);
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+    }
+    .badge-amber {
+      border-color: rgba(245, 158, 11, 0.4);
+      background: rgba(245, 158, 11, 0.12);
+      color: #fbbf24;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #f8fafc;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 8px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(51, 65, 85, 0.6);
+      font-size: 12px;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: #94a3b8; font-weight: 600; }
+    .val { color: #e2e8f0; font-family: ui-monospace, monospace; text-align: right; word-break: break-all; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: #334155; }
+    .btn-primary { background: #4f46e5; border-color: #6366f1; }
+    .btn-primary:hover { background: #4338ca; }
+    .btn-emerald { background: #059669; border-color: #10b981; }
+    .btn-emerald:hover { background: #047857; }
+    pre {
+      margin: 8px 0 0;
+      padding: 12px;
+      border-radius: 10px;
+      background: #020617;
+      border: 1px solid #1e293b;
+      color: #34d399;
+      font-family: ui-monospace, monospace;
+      font-size: 11.5px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    .log-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #020617;
+      border: 1px solid #1e293b;
+      font-family: ui-monospace, monospace;
+      font-size: 11.5px;
+      color: #38bdf8;
+      min-height: 44px;
+    }
+    .footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 11px;
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid #1e293b;
+      font-family: ui-monospace, monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div>
+        <div class="hero-title">BIN_LANCRE // Z-CORE LAUNCHER CONSOLE</div>
+        <div class="hero-sub">Audio Sync Hub • Gatekeeper 979V11 • Master Node S24 / S22 SM-S901W</div>
+      </div>
+      <div class="badges">
+        <span class="badge badge-amber">LICENSE NETSECUREPRO.CA</span>
+        <span class="badge">GEMIN CORE V7 PRO FINAL</span>
+        <span class="badge badge-ok">ZOUBIROU-IA-2025</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Profil Système &amp; Nœud Maître</h2>
+        <div class="row"><span class="label">Opérateur</span><span class="val">M.I. ZOUBIROU (1976ilies@gmail.com)</span></div>
+        <div class="row"><span class="label">Appareil Maître</span><span class="val">Galaxy S22 SM-S901W / Node S24</span></div>
+        <div class="row"><span class="label">Gatekeeper Key</span><span class="val">979V11 (Montreal QC)</span></div>
+        <div class="row"><span class="label">Destination Drive</span><span class="val">gdrive:/Z-CORE/Captures/</span></div>
+        <div class="row"><span class="label">Conformité</span><span class="val">LOI 25 LOCAL-FIRST</span></div>
+        <div class="btn-row">
+          <a href="/" class="btn btn-primary">Ouvrir Audio Sync Hub</a>
+          <a href="/assets/device_configuration_data.html" class="btn">Fiche S22</a>
+          <a href="/assets/mobile_devices_history.html" class="btn">Injection Appareils</a>
+          <a href="/manifest.json" class="btn">Manifest</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Diagnostic Live Serveur &amp; Tunnel IA22</h2>
+        <div class="row"><span class="label">Endpoint API</span><span class="val">/api/health &amp; /api/ia22/ping</span></div>
+        <div class="row">
+          <span class="label">Tunnel Cloudflare</span>
+          <span class="val">retailers-mitchell-customs-rotation.trycloudflare.com</span>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-emerald" onclick="checkHealth()">Tester /api/health</button>
+          <button type="button" class="btn btn-primary" onclick="pingTunnel()">Ping Tunnel IA22</button>
+        </div>
+        <div id="diagLog" class="log-box">Prêt. Cliquez sur un bouton pour interroger le backend.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Séquence Launcher Host Local Proxy &amp; Rclone Sync</h2>
+      <pre id="launcherCmd">bash ~/launcher.hostlocalproxy.sh --mode auto --tunnel cloudflare --url "https://retailers-mitchell-customs-rotation.trycloudflare.com" --gatekeeper 979V11
+rclone copy ./storage/ gdrive:/Z-CORE/Captures/ --progress --transfers=2 --checkers=4
+adb shell am broadcast -a com.example.audiosynchub.IA22_SESSION_ACTIVE --es message "IA22 : SESSION ACTIVE - M.I. ZOUBIROU"</pre>
+      <div class="btn-row">
+        <button type="button" class="btn" onclick="copyLauncher()">Copier les commandes</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      LICENSE NETSECUREPRO.CA • GEMIN CORE V7 PRO FINAL • IA_LOGIC_SIGNATURE:ZOUBIROU-IA-2025
+    </div>
+  </div>
+
+  <script>
+    const logEl = document.getElementById('diagLog');
+
+    async function checkHealth() {
+      logEl.textContent = 'Vérification /api/health...';
+      try {
+        const res = await fetch('/api/health');
+        const data = await res.json();
+        logEl.textContent = 'OK HTTP ' + res.status + ' -> ' + JSON.stringify(data);
+      } catch (err) {
+        logEl.textContent = 'Erreur /api/health: ' + (err && err.message ? err.message : err);
+      }
+    }
+
+    async function pingTunnel() {
+      const target = 'https://retailers-mitchell-customs-rotation.trycloudflare.com';
+      logEl.textContent = 'Ping IA22 en cours (' + target + ')...';
+      try {
+        const res = await fetch('/api/ia22/ping?url=' + encodeURIComponent(target));
+        const data = await res.json();
+        logEl.textContent = JSON.stringify(data);
+      } catch (err) {
+        logEl.textContent = 'Erreur Ping IA22: ' + (err && err.message ? err.message : err);
+      }
+    }
+
+    async function copyLauncher() {
+      const txt = document.getElementById('launcherCmd').textContent;
+      try {
+        await navigator.clipboard.writeText(txt);
+        logEl.textContent = 'Commandes BIN_LANCRE copiées dans le presse-papiers.';
+      } catch {
+        logEl.textContent = 'Copie presse-papiers non autorisée par le navigateur.';
+      }
+    }
+  </script>
+</body>
+</html>
